@@ -48,6 +48,9 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
 .chips{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
 .chip{height:52px;border-radius:10px;border:1px solid var(--line);background:var(--field);color:var(--text);font:inherit;font-size:1.05rem;font-weight:600;cursor:pointer;touch-action:manipulation;transition:background-color .2s,color .2s}
 .chip[aria-pressed=true]{background:var(--gold);color:#13160f;border-color:var(--gold)}
+.err{margin:0 0 6px;font-size:.85rem;color:#f0cfca;text-align:right}
+.err[hidden]{display:none}
+input[aria-invalid=true]{border-color:rgba(190,80,70,.7)}
 .hint{margin-top:12px;color:var(--muted);font-size:.92rem}
 .result{border-color:rgba(201,164,92,.5);background:rgba(201,164,92,.07)}
 .big{font-family:var(--serif);font-size:clamp(3.4rem,15vw,4.8rem);font-weight:500;line-height:1;color:var(--text)}
@@ -120,7 +123,7 @@ footer{margin-top:32px;padding-top:22px;border-top:1px solid var(--line);text-al
     <p class="pct" id="pct">0% funded</p>
     <div class="stats">
       <div class="stat"><b id="left">$0</b><span>Still to save</span></div>
-      <div class="stat"><b id="time">&ndash;</b><span>Time to goal</span></div>
+      <div class="stat"><b id="time">&mdash;</b><span>Time to goal</span></div>
     </div>
   </section>
 
@@ -156,18 +159,31 @@ footer{margin-top:32px;padding-top:22px;border-top:1px solid var(--line);text-al
   function calc(){
     var total=0;document.querySelectorAll(".ess").forEach(function(e){total+=val(e)});
     var target=total*months,saved=val($("saved")),per=val($("per"));
-    var left=Math.max(target-saved,0),pct=target>0?Math.min(saved/target*100,100):0;
+    var left=Math.max(Math.round((target-saved)*100)/100,0),pct=target>0?Math.min(saved/target*100,100):0;
     $("total").textContent=fmt(total);$("target").textContent=fmt(target);$("left").textContent=fmt(left);
-    $("bar").style.width=pct+"%";$("barwrap").setAttribute("aria-valuenow",Math.round(pct));
-    $("pct").textContent=Math.round(pct)+"% funded";
-    var time="\u2013",txt;
+    $("bar").style.width=pct+"%";$("barwrap").setAttribute("aria-valuenow",Math.floor(pct));
+    $("pct").textContent=Math.floor(pct)+"% funded";
+    var time="\u2014",txt;
     if(!total)txt="Enter your monthly essentials to see your target.";
     else if(!left){time="Done";txt=months+" months of essentials. You\u2019ve already reached your goal."}
-    else if(!per)txt=months+" months of essentials. Add what you can save each month to see your timeline.";
+    else if(!per)txt=months+" months of essentials. Enter a monthly savings amount to see how long it will take.";
     else{time=span(Math.ceil(left/per));txt=months+" months of essentials. At "+fmt(per)+"/mo you\u2019ll get there in "+time+"."}
     $("time").textContent=time;$("explain").textContent=txt;
   }
-  document.querySelectorAll("input[type=number]").forEach(function(e){e.addEventListener("input",calc)});
+  document.querySelectorAll("input[type=number]").forEach(function(e){
+    var m=document.createElement("p");
+    m.className="err";m.id=e.id+"-err";m.setAttribute("role","alert");m.hidden=true;
+    m.textContent="Please enter 0 or more.";
+    e.closest(".row").insertAdjacentElement("afterend",m);
+    e.setAttribute("aria-describedby",m.id);
+    e.addEventListener("keydown",function(ev){if(ev.key==="-"||ev.key==="e"||ev.key==="E"||ev.key==="+")ev.preventDefault()});
+    e.addEventListener("input",function(){
+      var neg=parseFloat(e.value)<0;
+      m.hidden=!neg;
+      if(neg)e.setAttribute("aria-invalid","true");else e.removeAttribute("aria-invalid");
+      calc();
+    });
+  });
   document.querySelectorAll(".chip").forEach(function(b){b.addEventListener("click",function(){
     months=+b.dataset.m;
     document.querySelectorAll(".chip").forEach(function(c){c.setAttribute("aria-pressed",c===b)});
