@@ -34,27 +34,19 @@ body{
 }
 img{display:block;max-width:100%;height:auto}
 .wrap{max-width:1120px;margin:0 auto;padding-inline:var(--pad)}
-
-/* calculator promo bar */
 .promo{display:block;text-align:center;padding:12px var(--pad);background:rgba(201,164,92,.12);border-bottom:1px solid var(--line);color:var(--text);text-decoration:none;font-size:.92rem;font-weight:500;touch-action:manipulation;transition:background-color .2s}
 .promo:hover{background:rgba(201,164,92,.2)}
 .promo strong{color:var(--gold-hi);font-weight:600}
 .promo:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
-
-/* header */
 .top{display:flex;justify-content:space-between;align-items:center;padding-block:22px}
 .logo{font-family:var(--serif);font-size:1.6rem;font-weight:600;letter-spacing:.01em;color:var(--text);text-decoration:none}
 .logo span{color:var(--gold)}
 .tag{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
-
-/* hero */
 .hero{display:grid;gap:36px;padding-block:clamp(28px,6vw,72px) clamp(40px,7vw,88px);align-items:center}
 .kicker{font-size:.75rem;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
 h1{font-family:var(--serif);font-weight:500;font-size:clamp(2.8rem,9vw,5.2rem);line-height:1.02;letter-spacing:-.01em;text-wrap:balance}
 h1 em{color:var(--gold);font-weight:500}
 .lede{margin-top:22px;font-size:clamp(1.02rem,2.4vw,1.2rem);color:var(--muted);max-width:30em}
-
-/* form */
 .signup{margin-top:30px;max-width:440px}
 .signup form{display:block}
 .signup .formkit-fields,.signup .formkit-field{display:grid;gap:12px}
@@ -84,12 +76,8 @@ h1 em{color:var(--gold);font-weight:500}
 .msg.show{display:block}
 .msg.ok{background:rgba(201,164,92,.12);border:1px solid var(--line);color:var(--text)}
 .msg.err{background:rgba(190,80,70,.14);border:1px solid rgba(190,80,70,.4);color:#f0cfca}
-
-/* cover */
 .cover{justify-self:center;width:100%;max-width:440px}
 .cover img{width:100%;aspect-ratio:945/1180;object-fit:cover;border-radius:16px;border:1px solid var(--line);background:#0a0a09}
-
-/* points */
 .points{border-top:1px solid var(--line)}
 .points ol{list-style:none;display:grid;gap:0}
 .points li{padding-block:30px;border-bottom:1px solid var(--line)}
@@ -98,17 +86,12 @@ h1 em{color:var(--gold);font-weight:500}
 h2{font-family:var(--serif);font-weight:500;line-height:1.15}
 .points h2{font-size:clamp(1.55rem,4vw,1.9rem);margin-bottom:8px}
 .points p{color:var(--muted);max-width:26em}
-
-/* closing */
 .close{border-top:1px solid var(--line);text-align:center;padding-block:clamp(48px,8vw,96px)}
 .close h2{font-size:clamp(2.1rem,6vw,3.4rem);text-wrap:balance}
 .close h2 em{color:var(--gold)}
 .close p.sub{margin:14px auto 0;color:var(--muted);max-width:26em}
 .close .signup{margin-inline:auto;text-align:center}
-
 footer{border-top:1px solid var(--line);padding-block:26px;text-align:center;font-size:.84rem;color:#8b968f}
-
-/* wider screens */
 @media (min-width:860px){
   .hero{grid-template-columns:1.15fr .85fr;gap:72px}
   .cover{max-width:400px;justify-self:end}
@@ -119,21 +102,17 @@ footer{border-top:1px solid var(--line);padding-block:26px;text-align:center;fon
 </style>
 </head>
 <body>
-
 <a class="promo" href="emergency.html">New: <strong>Try our Free Emergency Fund Calculator &rarr;</strong></a>
-
 <header class="wrap top">
   <a class="logo" href="/" aria-label="CapitalStack home">Capital<span>Stack</span></a>
   <span class="tag">Free ebook</span>
 </header>
-
 <main>
   <section class="wrap hero">
     <div>
       <p class="kicker">The Budgeting Blueprint</p>
       <h1>Budgeting, for people who <em>hate math.</em></h1>
       <p class="lede">A quick 8-page blueprint to help you get your budget in order, save money and build better financial habits, all in less than 10 minutes.</p>
-
       <div class="signup">
         <form action="https://app.kit.com/forms/10173215/subscriptions" class="seva-form formkit-form" method="post" data-sv-form="10173215" data-uid="cf28fcda74" data-format="inline" data-version="5" data-options="{&quot;settings&quot;:{&quot;after_subscribe&quot;:{&quot;action&quot;:&quot;message&quot;,&quot;success_message&quot;:&quot;Success! Now check your email to confirm your subscription.&quot;,&quot;redirect_url&quot;:&quot;&quot;}}}">
           <ul class="formkit-alert formkit-alert-error" data-element="errors" data-group="alert"></ul>
@@ -145,13 +124,10 @@ footer{border-top:1px solid var(--line);padding-block:26px;text-align:center;fon
         <p class="note">We respect your privacy. Unsubscribe anytime.</p>
       </div>
     </div>
-
     <div class="cover">
-      <!-- REPLACE src below with your original cover image -->
-      <img src="cover.jpg" width="945" height="1180" alt="The Budgeting Blueprint for people who hate math, by CapitalStack" fetchpriority="high" decoding="async">
+      <img src="ebook cover.jpg" width="945" height="1180" alt="The Budgeting Blueprint for people who hate math, by CapitalStack" fetchpriority="high" decoding="async">
     </div>
   </section>
-
   <section class="points">
     <div class="wrap">
       <ol>
@@ -161,7 +137,6 @@ footer{border-top:1px solid var(--line);padding-block:26px;text-align:center;fon
       </ol>
     </div>
   </section>
-
   <section class="close">
     <div class="wrap">
       <h2>Your money, <em>simplified.</em></h2>
@@ -179,9 +154,7 @@ footer{border-top:1px solid var(--line);padding-block:26px;text-align:center;fon
     </div>
   </section>
 </main>
-
 <footer>&copy; 2026 CapitalStack</footer>
-
 <script src="https://f.convertkit.com/ckjs/ck.5.js"></script>
 </body>
 </html>
