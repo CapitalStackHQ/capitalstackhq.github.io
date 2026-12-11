@@ -3,158 +3,312 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#0b1712">
-<meta name="color-scheme" content="dark">
-<meta name="description" content="Free 8-page budgeting ebook: get your budget in order, save money and build better financial habits in under 10 minutes.">
-<title>CapitalStack – The Budgeting Blueprint, free ebook</title>
+<meta name="theme-color" content="#FBF7F0">
+<meta name="color-scheme" content="light">
+<meta name="description" content="A free 8-page ebook. Three bank accounts, one 10-minute check for forgotten subscriptions, and payday transfers that save for you. No spreadsheet.">
+<title>The Budgeting Blueprint, a free ebook for people who hate math</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CapitalStack">
+<meta property="og:title" content="The Budgeting Blueprint, a free ebook for people who hate math">
+<meta property="og:description" content="A free 8-page ebook. Three bank accounts, one 10-minute check for forgotten subscriptions, and payday transfers that save for you. No spreadsheet.">
+<meta property="og:image" content="ebook%20cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Budgeting Blueprint, a free ebook for people who hate math">
+<meta name="twitter:description" content="A free 8-page ebook. Three bank accounts, one 10-minute check for forgotten subscriptions, and payday transfers that save for you. No spreadsheet.">
+<meta name="twitter:image" content="ebook%20cover.jpg">
+<link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://app.kit.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700;800&display=swap">
 <style>
 :root{
-  --bg:#0b1712;
-  --bg-2:#10211a;
-  --line:rgba(201,164,92,.22);
-  --text:#f3efe6;
-  --muted:#aeb7b0;
-  --gold:#c9a45c;
-  --gold-hi:#d8b672;
+  --bg:#FBF7F0; --band:#F3EBDD; --card:#FFFFFF;
+  --line:#E4D9C6;
+  --ink:#1C2430; --muted:#55606E; --faint:#5F6B78;
+  --coral:#C74324; --coral-hover:#B03A1F;
+  --teal:#176B5B; --teal-soft:rgba(23,107,91,.1);
   --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
   --sans:"Manrope",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
   --pad:clamp(20px,5vw,48px);
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{-webkit-text-size-adjust:100%;background:var(--bg)}
-body{
-  font-family:var(--sans);color:var(--text);line-height:1.6;
-  background:linear-gradient(180deg,var(--bg-2) 0,var(--bg) 720px) var(--bg);
-  -webkit-font-smoothing:antialiased;
-  padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
-}
+html{-webkit-text-size-adjust:100%;background:var(--bg);scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);line-height:1.6;background:var(--bg);-webkit-font-smoothing:antialiased;padding:env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left)}
 img{display:block;max-width:100%;height:auto}
 .wrap{max-width:1120px;margin:0 auto;padding-inline:var(--pad)}
-.promo{display:block;text-align:center;padding:12px var(--pad);background:rgba(201,164,92,.12);border-bottom:1px solid var(--line);color:var(--text);text-decoration:none;font-size:.92rem;font-weight:500;touch-action:manipulation;transition:background-color .2s}
-.promo:hover{background:rgba(201,164,92,.2)}
-.promo strong{color:var(--gold-hi);font-weight:600}
-.promo:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
-.top{display:flex;justify-content:space-between;align-items:center;padding-block:22px}
-.logo{font-family:var(--serif);font-size:1.6rem;font-weight:600;letter-spacing:.01em;color:var(--text);text-decoration:none}
-.logo span{color:var(--gold)}
-.tag{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
-.hero{display:grid;gap:36px;padding-block:clamp(28px,6vw,72px) clamp(40px,7vw,88px);align-items:center}
-.kicker{font-size:.75rem;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
-h1{font-family:var(--serif);font-weight:500;font-size:clamp(2.8rem,9vw,5.2rem);line-height:1.02;letter-spacing:-.01em;text-wrap:balance}
-h1 em{color:var(--gold);font-weight:500}
-.lede{margin-top:22px;font-size:clamp(1.02rem,2.4vw,1.2rem);color:var(--muted);max-width:30em}
-.signup{margin-top:30px;max-width:440px}
-.signup form{display:block}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:20px}
+.logo{font-family:var(--serif);font-size:1.65rem;font-weight:600;color:var(--ink);text-decoration:none;line-height:1}
+.logo span{color:var(--coral)}
+.pill{flex:none;font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:var(--teal);border-radius:999px;padding:8px 14px}
+.hero{display:grid;gap:40px;padding-block:clamp(14px,4vw,52px) clamp(44px,7vw,84px);align-items:center}
+.kicker{font-size:.8rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--teal);margin-bottom:14px}
+h1{font-family:var(--serif);font-weight:500;font-size:clamp(2.7rem,9vw,5.1rem);line-height:1.02;letter-spacing:-.01em;text-wrap:balance}
+h1 em,h2 em{color:var(--coral);font-style:italic}
+.lede{margin-top:20px;font-size:clamp(1.05rem,2.4vw,1.2rem);color:var(--muted);max-width:32em}
+.benefits{list-style:none;margin-top:24px;display:grid;gap:12px;max-width:34em}
+.benefits li{display:flex;gap:12px;align-items:flex-start;font-size:1rem;color:var(--ink)}
+.tick{flex:none;width:26px;height:26px;margin-top:1px;border-radius:50%;background:var(--teal-soft);border:1px solid rgba(23,107,91,.35);color:var(--teal);display:grid;place-items:center;font-size:.85rem;font-weight:800}
+.signup{margin-top:28px;max-width:470px}
+.signup label{display:block;font-weight:700;font-size:1.02rem;margin-bottom:10px}
 .signup .formkit-fields,.signup .formkit-field{display:grid;gap:12px}
-.formkit-alert{list-style:none;font-size:.92rem;padding:12px 14px;border-radius:10px;margin-bottom:12px}
+.formkit-alert{list-style:none;font-size:.95rem;padding:12px 14px;border-radius:10px;margin-bottom:12px}
 .formkit-alert:empty{display:none}
-.formkit-alert-success{background:rgba(201,164,92,.12);border:1px solid var(--line)}
-.formkit-alert-error{background:rgba(190,80,70,.14);border:1px solid rgba(190,80,70,.4);color:#f0cfca}
-.signup input{
-  width:100%;height:54px;padding:0 18px;border-radius:10px;
-  background:rgba(255,255,255,.04);border:1px solid var(--line);
-  color:var(--text);font:inherit;font-size:16px;outline:none;-webkit-appearance:none;appearance:none;
-  transition:border-color .2s
-}
-.signup input::placeholder{color:#7d8981}
-.signup input:focus{border-color:var(--gold)}
-.signup button{
-  height:54px;border:0;border-radius:10px;cursor:pointer;touch-action:manipulation;
-  background:var(--gold);color:#13160f;font:inherit;font-size:16px;font-weight:600;
-  transition:background-color .2s,transform .1s
-}
-.signup button:hover{background:var(--gold-hi)}
-.signup button:active{transform:scale(.985)}
+.formkit-alert-success{background:var(--teal-soft);border:1px solid rgba(23,107,91,.4);color:var(--ink)}
+.formkit-alert-error{background:rgba(199,67,36,.09);border:1px solid rgba(199,67,36,.45);color:#8F2D15}
+.signup input{width:100%;height:58px;padding:0 18px;border-radius:12px;background:#fff;border:1.5px solid #C4AF87;color:var(--ink);font:inherit;font-size:16px;outline:none;-webkit-appearance:none;appearance:none;transition:border-color .2s,box-shadow .2s}
+.signup input::placeholder{color:#7A8492}
+.signup input:focus{border-color:var(--teal);box-shadow:0 0 0 3px rgba(23,107,91,.18)}
+.signup button,.cta{width:100%;min-height:58px;border:0;border-radius:12px;cursor:pointer;touch-action:manipulation;background:var(--coral);color:#fff;font:inherit;font-size:1.05rem;font-weight:800;transition:background-color .2s,transform .1s}
+.signup button:hover,.cta:hover{background:var(--coral-hover)}
+.signup button:active,.cta:active{transform:scale(.985)}
 .signup button:disabled{opacity:.6;cursor:default}
-.signup input:focus-visible,.signup button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
-.note{margin-top:12px;font-size:.84rem;color:#8b968f}
-.msg{display:none;font-size:.92rem;padding:12px 14px;border-radius:10px}
-.msg.show{display:block}
-.msg.ok{background:rgba(201,164,92,.12);border:1px solid var(--line);color:var(--text)}
-.msg.err{background:rgba(190,80,70,.14);border:1px solid rgba(190,80,70,.4);color:#f0cfca}
-.cover{justify-self:center;width:100%;max-width:440px}
-.cover img{width:100%;aspect-ratio:945/1180;object-fit:cover;border-radius:16px;border:1px solid var(--line);background:#0a0a09}
-.points{border-top:1px solid var(--line)}
-.points ol{list-style:none;display:grid;gap:0}
+.signup input:focus-visible,.signup button:focus-visible,.cta:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+.note{margin-top:12px;font-size:.9rem;color:var(--faint)}
+.cover{justify-self:center;width:100%;max-width:430px}
+.cover-frame{position:relative}
+.cover img{width:100%;height:auto;object-fit:contain;border-radius:16px;border:1px solid var(--line);background:#fff;box-shadow:0 24px 48px rgba(28,36,48,.16)}
+.free-badge{position:absolute;top:16px;right:16px;background:var(--coral);color:#fff;font-weight:800;letter-spacing:.1em;text-transform:uppercase;font-size:.82rem;padding:9px 15px;border-radius:999px;box-shadow:0 8px 20px rgba(28,36,48,.22)}
+.cover figcaption{margin-top:16px;text-align:center;color:var(--muted);font-size:.98rem}
+.stats{border-block:1px solid var(--line);background:var(--band)}
+.stats ul{list-style:none;display:grid;grid-template-columns:repeat(2,1fr)}
+.stats li{padding:24px 14px;text-align:center;border-bottom:1px solid var(--line)}
+.stats li:nth-child(odd){border-right:1px solid var(--line)}
+.stats li:nth-last-child(-n+2){border-bottom:0}
+.stats b{display:block;font-family:var(--serif);font-size:2.15rem;font-weight:600;line-height:1;color:var(--teal)}
+.stats span{display:block;margin-top:7px;color:var(--muted);font-size:.92rem;line-height:1.35}
+section.block{padding-block:clamp(52px,8vw,88px)}
+section.band{background:var(--band);border-block:1px solid var(--line)}
+.eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--teal);margin-bottom:14px}
+h2{font-family:var(--serif);font-weight:500;font-size:clamp(2.1rem,6vw,3.3rem);line-height:1.1;text-wrap:balance}
+.pain{list-style:none;margin-top:34px;display:grid;gap:16px}
+.pain li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.pain h3{font-size:1.12rem;margin-bottom:8px}
+.pain p{color:var(--muted)}
+.bridge{margin-top:30px;font-size:1.08rem;line-height:1.65;color:var(--ink);max-width:38em}
+.points ol{list-style:none;display:grid;margin-top:10px}
 .points li{padding-block:30px;border-bottom:1px solid var(--line)}
 .points li:last-child{border-bottom:0}
-.n{font-family:var(--serif);font-size:1.15rem;color:var(--gold);margin-bottom:6px;display:block}
-h2{font-family:var(--serif);font-weight:500;line-height:1.15}
-.points h2{font-size:clamp(1.55rem,4vw,1.9rem);margin-bottom:8px}
-.points p{color:var(--muted);max-width:26em}
-.close{border-top:1px solid var(--line);text-align:center;padding-block:clamp(48px,8vw,96px)}
-.close h2{font-size:clamp(2.1rem,6vw,3.4rem);text-wrap:balance}
-.close h2 em{color:var(--gold)}
-.close p.sub{margin:14px auto 0;color:var(--muted);max-width:26em}
-.close .signup{margin-inline:auto;text-align:center}
-footer{border-top:1px solid var(--line);padding-block:26px;text-align:center;font-size:.84rem;color:#8b968f}
+.n{font-family:var(--serif);font-size:1.2rem;font-weight:600;color:var(--teal);display:block;margin-bottom:6px}
+.points h3{font-family:var(--serif);font-weight:500;font-size:clamp(1.6rem,4vw,1.95rem);line-height:1.15;margin-bottom:9px}
+.points p{color:var(--muted);max-width:30em}
+.mid-cta{max-width:470px;margin:14px auto 0;text-align:center}
+.mid-cta p{margin-top:12px;color:var(--faint);font-size:.92rem}
+.steps{list-style:none;margin-top:36px;display:grid;gap:16px}
+.steps li{display:flex;gap:18px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.step-n{flex:none;width:44px;height:44px;border-radius:50%;background:var(--teal);color:#fff;font-weight:800;font-size:1.15rem;display:grid;place-items:center}
+.steps h3{font-size:1.12rem;margin:7px 0 6px}
+.steps p{color:var(--muted)}
+.faq-list{margin-top:32px;border-top:1px solid var(--line)}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;min-height:58px;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:16px 2px;font-weight:700;font-size:1.04rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";flex:none;color:var(--coral);font-size:1.5rem;font-weight:500;line-height:1}
+details[open] summary::after{content:"−"}
+details p{padding:0 2px 22px;color:var(--muted);max-width:42em}
+.close{text-align:center;padding-block:clamp(56px,9vw,100px)}
+.close .sub{margin:16px auto 0;color:var(--muted);max-width:30em;font-size:1.06rem}
+.close .signup{margin-inline:auto;text-align:left}
+.close .note{text-align:center}
+footer{border-top:1px solid var(--line);padding-block:30px;text-align:center;font-size:.92rem;color:var(--faint)}
+footer a{display:inline-flex;align-items:center;min-height:44px;color:var(--teal);font-weight:600;text-decoration-color:var(--coral);text-underline-offset:4px;padding-inline:8px}
+.sticky-cta{display:none}
 @media (min-width:860px){
   .hero{grid-template-columns:1.15fr .85fr;gap:72px}
   .cover{max-width:400px;justify-self:end}
+  .stats ul{grid-template-columns:repeat(4,1fr)}
+  .stats li{border-bottom:0!important;border-right:1px solid var(--line);padding-block:32px}
+  .stats li:last-child{border-right:0}
+  .pain,.steps{grid-template-columns:repeat(3,1fr)}
   .points ol{grid-template-columns:repeat(3,1fr);gap:48px}
-  .points li{border-bottom:0;padding-block:56px}
+  .points li{border-bottom:0;padding-block:38px}
 }
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media (max-width:859px){
+  body{padding-bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .sticky-cta{position:fixed;left:12px;right:12px;bottom:calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:50;display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.98);border:1px solid var(--line);border-radius:16px;padding:12px 12px 12px 18px;box-shadow:0 18px 44px rgba(28,36,48,.22);transition:transform .25s,opacity .25s}
+  .sticky-cta.is-hidden{display:none}
+  .sticky-cta div{min-width:0;flex:1}
+  .sticky-cta strong{display:block;font-size:.98rem;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .sticky-cta span{display:block;color:var(--muted);font-size:.85rem;line-height:1.3}
+  .sticky-cta button{flex:none;min-height:52px;border:0;border-radius:11px;background:var(--coral);color:#fff;font:inherit;font-weight:800;padding:0 20px;cursor:pointer;touch-action:manipulation}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
-<a class="promo" href="emergency.html">New: <strong>Try our Free Emergency Fund Calculator &rarr;</strong></a>
 <header class="wrap top">
   <a class="logo" href="/" aria-label="CapitalStack home">Capital<span>Stack</span></a>
-  <span class="tag">Free ebook</span>
+  <span class="pill">Free ebook</span>
 </header>
 <main>
   <section class="wrap hero">
     <div>
-      <p class="kicker">The Budgeting Blueprint</p>
+      <p class="kicker">Free ebook · 8 pages</p>
       <h1>Budgeting, for people who <em>hate math.</em></h1>
-      <p class="lede">A quick 8-page blueprint to help you get your budget in order, save money and build better financial habits, all in less than 10 minutes.</p>
-      <div class="signup">
-        <form action="https://app.kit.com/forms/10173215/subscriptions" class="seva-form formkit-form" method="post" data-sv-form="10173215" data-uid="cf28fcda74" data-format="inline" data-version="5" data-options="{&quot;settings&quot;:{&quot;after_subscribe&quot;:{&quot;action&quot;:&quot;message&quot;,&quot;success_message&quot;:&quot;Success! Now check your email to confirm your subscription.&quot;,&quot;redirect_url&quot;:&quot;&quot;}}}">
+      <p class="lede">Most budgets die by week two. Usually because they ask you to write down every coffee. This one doesn't. On payday you split your money into three accounts, and after that you just spend from the right one.</p>
+      <ul class="benefits">
+        <li><span class="tick" aria-hidden="true">✓</span><span>No spreadsheet. Seriously.</span></li>
+        <li><span class="tick" aria-hidden="true">✓</span><span>A 10-minute check that finds the subscriptions you forgot you had</span></li>
+        <li><span class="tick" aria-hidden="true">✓</span><span>Transfers that leave on payday, before the weekend gets a chance to spend them</span></li>
+      </ul>
+      <div class="signup" id="signup">
+        <form action="https://app.kit.com/forms/10173215/subscriptions" class="seva-form formkit-form" method="post" data-sv-form="10173215" data-uid="cf28fcda74" data-format="inline" data-version="5" data-options="{&quot;settings&quot;:{&quot;after_subscribe&quot;:{&quot;action&quot;:&quot;message&quot;,&quot;success_message&quot;:&quot;Almost done! Check your inbox and confirm your email to get The Budgeting Blueprint.&quot;,&quot;redirect_url&quot;:&quot;&quot;}}}">
           <ul class="formkit-alert formkit-alert-error" data-element="errors" data-group="alert"></ul>
+          <label for="email-hero">Where do I send it?</label>
           <div data-element="fields" data-stacked="true" class="seva-fields formkit-fields">
-            <div class="formkit-field"><input class="formkit-input" name="email_address" aria-label="Email address" placeholder="name@gmail.com" required type="email" autocomplete="email" inputmode="email"></div>
-            <button data-element="submit" class="formkit-submit" type="submit"><span>Send me the ebook</span></button>
+            <div class="formkit-field"><input id="email-hero" class="formkit-input" name="email_address" aria-label="Email address" placeholder="Your email address" required type="email" autocomplete="email" inputmode="email"></div>
+            <button data-element="submit" class="formkit-submit" type="submit"><span>Email me the free ebook</span></button>
           </div>
         </form>
-        <p class="note">We respect your privacy. Unsubscribe anytime.</p>
+        <p class="note">It's free. You'll get one email to confirm, then the ebook. Unsubscribe whenever you like.</p>
       </div>
     </div>
-    <div class="cover">
-      <img src="ebook cover.jpg" width="945" height="1180" alt="The Budgeting Blueprint for people who hate math, by CapitalStack" fetchpriority="high" decoding="async">
+    <figure class="cover">
+      <div class="cover-frame">
+        <img src="ebook%20cover.jpg" width="945" height="1223" alt="The Budgeting Blueprint for people who hate math, by CapitalStack" fetchpriority="high" decoding="async">
+        <span class="free-badge">Free</span>
+      </div>
+      <figcaption>It's short. You'll finish it with your coffee.</figcaption>
+    </figure>
+  </section>
+
+  <section class="stats" aria-label="What you get">
+    <div class="wrap">
+      <ul>
+        <li><b>8</b><span>pages</span></li>
+        <li><b>10</b><span>minutes or so</span></li>
+        <li><b>3</b><span>accounts</span></li>
+        <li><b>0</b><span>spreadsheets</span></li>
+      </ul>
     </div>
   </section>
-  <section class="points">
+
+  <section class="block">
     <div class="wrap">
+      <p class="eyebrow">Sound familiar?</p>
+      <h2>If this is roughly your month</h2>
+      <ul class="pain">
+        <li><h3>Payday feels fine. The 20th doesn't.</h3><p>The money was there. Then rent, groceries, a birthday, a train ticket. Nobody can quite say where it went.</p></li>
+        <li><h3>You tried the app. Twice.</h3><p>Logging every purchase works until a busy week shows up. Then the streak breaks and the whole thing gets deleted.</p></li>
+        <li><h3>Something breaks, out comes the card</h3><p>A car repair. A phone that dies the night before work. Small stuff, but there's nothing set aside for it, so it turns into debt.</p></li>
+      </ul>
+      <p class="bridge">The fix in the Blueprint is mostly about order. Bills get covered first. Savings leave on payday. Whatever is left in the spending account is yours to spend without doing sums in your head.</p>
+    </div>
+  </section>
+
+  <section class="block band points">
+    <div class="wrap">
+      <p class="eyebrow">Inside</p>
+      <h2>What's actually in it</h2>
       <ol>
-        <li><span class="n">01</span><h2>Three accounts, zero math</h2><p>Fixed Bills, Guilt-Free Spending, and Savings. Your balance tells you what's left, so you stop tracking every penny.</p></li>
-        <li><span class="n">02</span><h2>The 50/30/20 split, without percentages</h2><p>Move the decimal one place left for one "tenth" — then 5 tenths to Needs, 3 to Wants, 2 to Savings.</p></li>
-        <li><span class="n">03</span><h2>Cancel 3 leaks, then automate it</h2><p>Scan the last 30 days for 10 minutes, cancel 3 subscriptions, then set payday transfers to build your €500 cushion on autopilot.</p></li>
+        <li><span class="n">01</span><h3>Three accounts, and that's the system</h3><p>One for fixed bills like rent and insurance. One for everyday spending. One for savings, ideally without a debit card attached. When the spending account is empty, you're done spending. The balance does the maths.</p></li>
+        <li><span class="n">02</span><h3>50/30/20 without a calculator</h3><p>Move the decimal point one place to the left. That gives you one tenth of your pay. Five tenths go to needs, three to wants, two to savings. A $1,800 paycheck splits into $900, $540 and $360.</p></li>
+        <li><span class="n">03</span><h3>Cancel three things, then automate</h3><p>Look through the last 30 days of transactions. It takes about 10 minutes. Find three leaks, the free trial that turned into a subscription, the gym you stopped going to in March, and cancel them today. Then set up payday transfers so the saving part happens on its own.</p></li>
+      </ol>
+      <div class="mid-cta">
+        <button class="cta" type="button" data-go-signup>Send me the ebook</button>
+        <p>Email above, confirm, done.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <p class="eyebrow">Getting it</p>
+      <h2>Three steps, none of them hard</h2>
+      <ol class="steps">
+        <li><span class="step-n">1</span><div><h3>Put your email in</h3><p>That's the whole form. One field.</p></div></li>
+        <li><span class="step-n">2</span><div><h3>Click the confirmation email</h3><p>It should land within a few minutes. If it's not in your inbox, check Promotions or Spam, that's usually where it hides.</p></div></li>
+        <li><span class="step-n">3</span><div><h3>Read it before your next payday</h3><p>Eight pages. The last one is a checklist: open the accounts, cancel the leaks, set the transfers.</p></div></li>
       </ol>
     </div>
   </section>
+
+  <section class="block band">
+    <div class="wrap">
+      <p class="eyebrow">Questions</p>
+      <h2>The obvious ones</h2>
+      <div class="faq-list">
+        <details>
+          <summary>Is it actually free?</summary>
+          <p>Yes. No card, no trial that quietly starts charging you. You give an email address, you get the ebook.</p>
+        </details>
+        <details>
+          <summary>How long does it take to read?</summary>
+          <p>About 10 minutes, maybe less. It's 8 pages and a fair chunk of that is examples.</p>
+        </details>
+        <details>
+          <summary>Do I need a budgeting app?</summary>
+          <p>No, and that's kind of the point. Your bank accounts do the tracking. If the spending account says $40, you have $40.</p>
+        </details>
+        <details>
+          <summary>What if my rent eats more than half my pay?</summary>
+          <p>Then the split bends. The Blueprint covers this: trim the wants first, keep saving something small, and don't throw the whole system out because the percentages aren't perfect.</p>
+        </details>
+        <details>
+          <summary>What happens after I sign up?</summary>
+          <p>A confirmation email, then the ebook. After that, occasional emails from CapitalStack. Every one has an unsubscribe link that works.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
   <section class="close">
     <div class="wrap">
-      <h2>Your money, <em>simplified.</em></h2>
-      <p class="sub">Join readers who traded money stress for a plan that just works.</p>
+      <p class="eyebrow">Free ebook</p>
+      <h2>Try it on your <em>next payday.</em></h2>
+      <p class="sub">Worst case, you spend 10 minutes reading and find one subscription you'd forgotten about. That alone is worth it.</p>
       <div class="signup">
-        <form action="https://app.kit.com/forms/10173215/subscriptions" class="seva-form formkit-form" method="post" data-sv-form="10173215" data-uid="cf28fcda74" data-format="inline" data-version="5" data-options="{&quot;settings&quot;:{&quot;after_subscribe&quot;:{&quot;action&quot;:&quot;message&quot;,&quot;success_message&quot;:&quot;Success! Now check your email to confirm your subscription.&quot;,&quot;redirect_url&quot;:&quot;&quot;}}}">
+        <form action="https://app.kit.com/forms/10173215/subscriptions" class="seva-form formkit-form" method="post" data-sv-form="10173215" data-uid="cf28fcda74" data-format="inline" data-version="5" data-options="{&quot;settings&quot;:{&quot;after_subscribe&quot;:{&quot;action&quot;:&quot;message&quot;,&quot;success_message&quot;:&quot;Almost done! Check your inbox and confirm your email to get The Budgeting Blueprint.&quot;,&quot;redirect_url&quot;:&quot;&quot;}}}">
           <ul class="formkit-alert formkit-alert-error" data-element="errors" data-group="alert"></ul>
+          <label for="email-close">Where do I send it?</label>
           <div data-element="fields" data-stacked="true" class="seva-fields formkit-fields">
-            <div class="formkit-field"><input class="formkit-input" name="email_address" aria-label="Email address" placeholder="name@gmail.com" required type="email" autocomplete="email" inputmode="email"></div>
-            <button data-element="submit" class="formkit-submit" type="submit"><span>Send me the ebook</span></button>
+            <div class="formkit-field"><input id="email-close" class="formkit-input" name="email_address" aria-label="Email address" placeholder="Your email address" required type="email" autocomplete="email" inputmode="email"></div>
+            <button data-element="submit" class="formkit-submit" type="submit"><span>Email me the free ebook</span></button>
           </div>
         </form>
-        <p class="note">Free forever. No spam. Unsubscribe anytime.</p>
+        <p class="note">It's free. You'll get one email to confirm, then the ebook. Unsubscribe whenever you like.</p>
       </div>
     </div>
   </section>
 </main>
-<footer>&copy; 2026 CapitalStack</footer>
+<footer>
+  <div class="wrap">
+    <p>© 2026 CapitalStack</p>
+    <p><a href="emergency.html">Emergency Fund Calculator</a></p>
+  </div>
+</footer>
+
+<div class="sticky-cta is-hidden" id="sticky-cta">
+  <div><strong>The Budgeting Blueprint</strong><span>Free, 8 pages</span></div>
+  <button type="button" data-go-signup>Get it free</button>
+</div>
+
+<script>
+(function(){
+  var heroInput=document.getElementById('email-hero');
+  function goSignup(){
+    heroInput.scrollIntoView({behavior:'smooth',block:'center'});
+    window.setTimeout(function(){heroInput.focus({preventScroll:true});},550);
+  }
+  document.querySelectorAll('[data-go-signup]').forEach(function(btn){
+    btn.addEventListener('click',goSignup);
+  });
+  var bar=document.getElementById('sticky-cta');
+  var visible=new Set();
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){visible.add(e.target);}else{visible.delete(e.target);}
+      });
+      bar.classList.toggle('is-hidden',visible.size>0);
+    },{threshold:0.15});
+    document.querySelectorAll('.signup').forEach(function(el){io.observe(el);});
+  }else{
+    bar.classList.remove('is-hidden');
+  }
+})();
+</script>
 <script src="https://f.convertkit.com/ckjs/ck.5.js"></script>
 </body>
 </html>
